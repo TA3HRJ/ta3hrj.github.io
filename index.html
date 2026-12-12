@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Taşındı — TA3HX</title>
+<script>
+(function () {
+  var map = {
+    "amator-telsiz-mevzuat": "https://mevzuat.aprsagent.com",
+    "saksiag": "https://saksiag.aprsagent.com",
+    "coax-cable-database": "https://coax.aprsagent.com",
+    "turkey-repeaters": "https://repeaters.aprsagent.com",
+    "amator-telsiz-egitimi": "https://sinav.aprsagent.com",
+    "anytone-d890uv-contact-generator": "https://contacts.aprsagent.com"
+  };
+  var p = location.pathname.split("/");
+  var hedef = map[p[1]];
+  var url = hedef ? hedef + "/" + p.slice(2).join("/") + location.search + location.hash
+                  : "https://github.com/TA3HX";
+  location.replace(url);
+})();
+</script>
+</head>
+<body>
+<p>Bu adres taşındı. GitHub hesabı artık <a href="https://github.com/TA3HX">github.com/TA3HX</a>.</p>
+<p>This address has moved. The GitHub account is now <a href="https://github.com/TA3HX">github.com/TA3HX</a>.</p>
+</body>
+</html>
